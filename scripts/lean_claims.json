@@ -8,7 +8,7 @@
       "sources": {
         "../machlib/foundations": {
           "repository": "../machlib",
-          "revision": "83d9c41a3bd85d1c33894dc4901f492f1e8638af"
+          "revision": "870489409285ba48f2e9783360e17564616ea3d6"
         }
       }
     }
@@ -59,7 +59,7 @@
         }
       ],
       "repository": "../machlib",
-      "revision": "83d9c41a3bd85d1c33894dc4901f492f1e8638af",
+      "revision": "870489409285ba48f2e9783360e17564616ea3d6",
       "file": "foundations/MachLib/CostTheory.lean",
       "environment": "machlib",
       "theorems": [
@@ -94,7 +94,7 @@
         }
       ],
       "repository": "../machlib",
-      "revision": "83d9c41a3bd85d1c33894dc4901f492f1e8638af",
+      "revision": "870489409285ba48f2e9783360e17564616ea3d6",
       "file": "foundations/MachLib/AcosHardwareForwardError.lean",
       "environment": "machlib",
       "theorems": [
@@ -111,7 +111,7 @@
         }
       ],
       "repository": "../machlib",
-      "revision": "83d9c41a3bd85d1c33894dc4901f492f1e8638af",
+      "revision": "870489409285ba48f2e9783360e17564616ea3d6",
       "file": "foundations/MachLib/AsinHardwareForwardError.lean",
       "environment": "machlib",
       "theorems": [
@@ -132,7 +132,7 @@
         }
       ],
       "repository": "../machlib",
-      "revision": "83d9c41a3bd85d1c33894dc4901f492f1e8638af",
+      "revision": "870489409285ba48f2e9783360e17564616ea3d6",
       "file": "foundations/MachLib/SinHardwareForwardError.lean",
       "environment": "machlib",
       "theorems": [
@@ -149,7 +149,7 @@
         }
       ],
       "repository": "../machlib",
-      "revision": "83d9c41a3bd85d1c33894dc4901f492f1e8638af",
+      "revision": "870489409285ba48f2e9783360e17564616ea3d6",
       "file": "foundations/MachLib/TanHardwareForwardError.lean",
       "environment": "machlib",
       "theorems": [
@@ -166,7 +166,7 @@
         }
       ],
       "repository": "../machlib",
-      "revision": "83d9c41a3bd85d1c33894dc4901f492f1e8638af",
+      "revision": "870489409285ba48f2e9783360e17564616ea3d6",
       "file": "foundations/MachLib/TanhHardwareForwardError.lean",
       "environment": "machlib",
       "theorems": [
@@ -187,7 +187,7 @@
         }
       ],
       "repository": "../machlib",
-      "revision": "83d9c41a3bd85d1c33894dc4901f492f1e8638af",
+      "revision": "870489409285ba48f2e9783360e17564616ea3d6",
       "file": "foundations/MachLib/FixedPointCertifier.lean",
       "environment": "machlib",
       "theorems": [
