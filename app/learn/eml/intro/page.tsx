@@ -828,7 +828,7 @@ lake build          # needs elan; about ten minutes the first time
 echo '#print axioms pid_is_bounded' >> /path/to/safe_pid.lean
 lake env lean /path/to/safe_pid.lean`}</Code>
         <Code>{`'pid_is_bounded' depends on axioms: [propext, Classical.choice, Real, Quot.sound,
- addR, leR, le_iff_lt_or_eq, ltR, mulR, negR, realOfScientific, zeroR]`}</Code>
+ addR, divR, leR, le_iff_lt_or_eq, ltR, mulR, negR, oneR, zeroR]`}</Code>
         <P>
           No <Inline>sorryAx</Inline> in the list, so{" "}
           <Inline>pid_is_bounded</Inline> is proved. The list is what the proof
@@ -1079,7 +1079,7 @@ eml-compile my_project.eml --target lean -o my_project.lean
 eml-compile my_project.eml --target verilog -o my_project.v`}</Code>
         <P>
           Then run <Inline>#print axioms force_proportional</Inline> as in
-          Lesson 4. With monogate-forge 0.16.0 it shows{" "}
+          Lesson 4. With monogate-forge 0.18.0 it shows{" "}
           <Inline>sorryAx</Inline>: the bound is true (the output stays under
           1000 + 500) but not proved. Can you rewrite the function so it is?
         </P>

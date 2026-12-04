@@ -248,7 +248,7 @@ fn safe_output(error: Real, integral: Real) -> Real
     clamp(pid(error, integral, 2.5, 0.1), -100.0, 100.0)
 }`,
         explanation: [
-          "The compiler emits THREE theorems, one per @verify. With monogate-forge 0.16.0, #print axioms shows two proved and one not.",
+          "The compiler emits THREE theorems, one per @verify. With monogate-forge 0.18.0, #print axioms shows two proved and one not.",
           "saturated_in_range and safe_output_bounded are proved: no sorryAx.",
           "pid_bounded is true (the output stays under 10·50 + 1·500 = 1000) but not proved: the tactics Forge tries do not find a proof for a bound that multiplies two bounded inputs, like Kp · error.",
           "safe_output_bounded does not need pid_bounded. The clamp alone keeps the output in [-100, 100] whatever pid returns, so a clamp at the boundary makes the system property provable while an inner one is still open.",

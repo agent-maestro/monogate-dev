@@ -442,7 +442,7 @@ export default function EmlIntroPage() {
 
       <footer style={{ marginTop: 24, border: "1px solid rgba(232,160,32,0.28)", borderRadius: 6, background: "rgba(232,160,32,0.07)", padding: 16 }}>
         <p style={{ margin: 0, color: "#fff2a6", fontSize: 13, lineHeight: 1.6 }}>
-          This course shows the EML -&gt; C -&gt; ESP32 path and a checked proof. With monogate-forge 0.16.0 and MachLib, guard_output_bounded is proved. The proof covers the function, not the firmware or the hardware; those need their own evidence.
+          This course shows the EML -&gt; C -&gt; ESP32 path and a checked proof. With monogate-forge 0.18.0 and MachLib, guard_output_bounded is proved. The proof covers the function, not the firmware or the hardware; those need their own evidence.
         </p>
       </footer>
     </Shell>

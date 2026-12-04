@@ -4,8 +4,8 @@
     "machlib_core_theorems": {
       "kind": "url",
       "url": "https://raw.githubusercontent.com/agent-maestro/machlib/master/README.md",
-      "extract": "\\| theorems outside `Discovered/` \\| ([0-9 ,\\u202f]+) \\|",
-      "_note": "machlib's own prose gate keeps this README row equal to `python3 tools/count_theorems.py --scope core`; 7 672 on 2026-09-12."
+      "extract": "\\| kernel-checked theorems \\| ([0-9 ,\\u202f]+) \\|",
+      "_note": "machlib's README row from its theorem ledger (python3 tools/theorem_ledger/ledger.py), kept equal to the ledger by machlib's prose gate: 9 761 on 2026-12-04. It replaced the text-count row \"theorems outside Discovered/\" (7 672 on 2026-09-12), which machlib dropped on 2026-10-10 when its counts moved to the ledger; the old pattern stopped matching, the source went UNAVAILABLE, and every deploy since was blocked."
     },
     "level1_lessons": {
       "kind": "count",

@@ -218,7 +218,7 @@
     },
     {
       "file": "app/learn/eml/intro/guard/page.tsx",
-      "line": "With monogate-forge 0.16.0 and MachLib, guard_output_bounded is proved.",
+      "line": "With monogate-forge 0.18.0 and MachLib, guard_output_bounded is proved.",
       "reason": "the same verdict in the course footer; re-derived by check_lesson_proofs (guard.guard_output_bounded), which also requires 0.16.0 to be the compiler it ran"
     },
     {
