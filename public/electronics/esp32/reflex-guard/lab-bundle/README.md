@@ -3,8 +3,9 @@
 This folder is the learner-facing hardware dashboard launcher for Reflex Lab 01.
 
 The web course and simulator run in the browser, and so does the live ESP32
-dashboard now: Chrome or Edge reads the board over USB. The Windows app and the
-Python dashboard in this folder are still here if you prefer them.
+dashboard now: Chrome or Edge reads the board over USB. The Python dashboard
+and its launcher in this folder are still here for anyone working from a copy of
+the repository.
 
 ## Quick Start
 
@@ -39,15 +40,16 @@ Monogate bench-verified Mac run.
 
 ## Other Ways To Run The Dashboard
 
-### Windows App
+These run `dashboard.py` from a copy of the Monogate Electronics repository, so
+they need Python 3 with `pyserial` (`python -m pip install pyserial`).
+
+### Windows Launcher
 
 1. Plug in the ESP32 with a data-capable USB cable.
 
-2. Double-click `MonogateDashboard.exe` if it is present.
+2. Double-click `start-reflex-dashboard.bat` in this folder.
 
-3. If you do not see the exe, double-click `start-reflex-dashboard.bat`.
-
-4. Wait for the browser to open:
+3. Wait for the browser to open:
 
 ```text
 http://127.0.0.1:5191/live-board
@@ -96,12 +98,6 @@ $env:MG_SERIAL_BAUD = "115200"
 The launcher starts:
 
 ```powershell
-MonogateDashboard.exe
-```
-
-If the exe is not present, the launcher falls back to:
-
-```powershell
 python dashboards\esp32-arduino\dashboard.py --port auto --baud 115200
 ```
 
@@ -123,6 +119,6 @@ Those outputs become part of the course evidence packet.
 ## Boundary
 
 The web dashboard is a page on monogate.dev, but the board is read inside your
-browser: serial data is not uploaded. The Windows app and the Python dashboard
-are local lab helpers, not cloud software, and do not upload serial data
-either. None of them certifies hardware behavior.
+browser: serial data is not uploaded. The Python dashboard is a local lab
+helper, not cloud software, and does not upload serial data either. Neither
+certifies hardware behavior.
