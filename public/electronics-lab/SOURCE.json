@@ -1,11 +1,11 @@
 {
   "schema_version": "monogate.electronics_lab_source.v0",
-  "generated_at": "2026-07-26T01:21:40.256018+00:00",
+  "generated_at": "2026-12-10T06:55:42.690263+00:00",
   "public_route": "https://monogate.dev/electronics",
   "public_rewrite_target": "/electronics-lab/index.html",
   "source_repo": "https://github.com/agent-maestro/monogate-electronics",
   "source_path": "apps/electronics-lab",
-  "source_commit": "d2bf30c5ef98a52be58ecd665ffabf8b25600a57",
+  "source_commit": "6dfe6a1b22e75754a0b7a7363dcb54fa09d64060",
   "source_dirty": false,
   "source_status": [],
   "build_command": "python scripts/sync_electronics_lab_public.py",
@@ -28,8 +28,8 @@
     "production_controller_claim": false
   },
   "hardware_evidence": {
-    "generated_at": "2026-07-25T21:24:08.444947+00:00",
-    "packets_scanned": 23,
+    "generated_at": "2026-12-10T06:52:20.218293+00:00",
+    "packets_scanned": 24,
     "tracks": {
       "artya7": {
         "label": "FPGA / Arty A7",
@@ -80,9 +80,19 @@
       "sha256": "8b1caff38fbcd391d59d8035cfea52eaf5d879d22312287f726308f8223cccc4"
     },
     {
+      "path": "assets/artyContractLab-BFsAMKSl.js",
+      "bytes": 3659,
+      "sha256": "ea6938f28ea1872213ffd36db7bbe46ffd6921a7239534ba3fa8c297576fbde5"
+    },
+    {
       "path": "assets/ArtyContractLab-CVLxBti0.js",
       "bytes": 8142,
       "sha256": "cf7879893ab0613c2726bfea210413dc730092a869a0680fd40ae38ab64531b2"
+    },
+    {
+      "path": "assets/artyGuardModel-oyLThbPX.js",
+      "bytes": 798,
+      "sha256": "50a6bb706981b10abdd296caf67db47db7d886ea407c53dce1f19c86d4601d6e"
     },
     {
       "path": "assets/ArtyPhysicalBuild-DSzBEMDH.js",
@@ -100,9 +110,29 @@
       "sha256": "834d9184e64c0ba32e77e070702e347e3b19d0ce47fd046cdacff705f2b0f439"
     },
     {
-      "path": "assets/GlossaryHint-C6LSk5K0.js",
+      "path": "assets/GlossaryHint-5D032ojf.js",
       "bytes": 671,
-      "sha256": "91b74321b42749f55e7afa38afb45bd125f353ce95a7f7df833dca6fd34e1f90"
+      "sha256": "2f03516ec3f9111dc488c7672b56f4673017a262d82278329a2bdcbeea50f4b2"
+    },
+    {
+      "path": "assets/icons-D5y1r_AZ.js",
+      "bytes": 38059,
+      "sha256": "f41cd329fa23e409a8ba7c5eff20dc16b33f8817b9b10573b2866b86931665ca"
+    },
+    {
+      "path": "assets/index-CIE03IqY.css",
+      "bytes": 278755,
+      "sha256": "14914ac124fa674624548fdf3d4136092b104f0da9c84788b5be1f49f6993109"
+    },
+    {
+      "path": "assets/index-DHcDJTtT.js",
+      "bytes": 311298,
+      "sha256": "051c49f0d464803b2099a51bee9fb58253aec71ca38f97ee934d5c2664d2debe"
+    },
+    {
+      "path": "assets/labEngine-BESM87HH.js",
+      "bytes": 9869,
+      "sha256": "e747963bd741ef4298698947bf7cdce02c082179a052bc4c95fc4dab1dcd23cc"
     },
     {
       "path": "assets/MonogateArtyEduLiveTool-BDQrIvS-.js",
@@ -125,56 +155,6 @@
       "sha256": "abfea8f6ede1cfc5787ca760cea143783a026a90663adfe592d502ef26509e45"
     },
     {
-      "path": "assets/OptimizationBoundaryLab-CVhh3pzB.js",
-      "bytes": 13258,
-      "sha256": "5fcdd5c372a72349e9916642fbfbb64178bad07928c677e9e83a7324707ebbfb"
-    },
-    {
-      "path": "assets/PhysicalBuildPanel-BPSSh1Q8.js",
-      "bytes": 15530,
-      "sha256": "754a0ca1b479aa93f922eccd60b172435925eed2587acff5c297247175e94581"
-    },
-    {
-      "path": "assets/ReflexContractLab-Di7ySCoU.js",
-      "bytes": 20122,
-      "sha256": "171582256dfe19a5f6f5a7c8e785f6e6ac313b1c60a9e4636f4b970e6da7ffe3"
-    },
-    {
-      "path": "assets/SimulatorBench-BIIgbQAM.js",
-      "bytes": 234081,
-      "sha256": "2cf77b46d285678851452848d631f421eb5a63df9de2c6304a412a8efe2924de"
-    },
-    {
-      "path": "assets/artyContractLab-BFsAMKSl.js",
-      "bytes": 3659,
-      "sha256": "ea6938f28ea1872213ffd36db7bbe46ffd6921a7239534ba3fa8c297576fbde5"
-    },
-    {
-      "path": "assets/artyGuardModel-oyLThbPX.js",
-      "bytes": 798,
-      "sha256": "50a6bb706981b10abdd296caf67db47db7d886ea407c53dce1f19c86d4601d6e"
-    },
-    {
-      "path": "assets/icons-D5y1r_AZ.js",
-      "bytes": 38059,
-      "sha256": "f41cd329fa23e409a8ba7c5eff20dc16b33f8817b9b10573b2866b86931665ca"
-    },
-    {
-      "path": "assets/index-Bw2_5oUb.css",
-      "bytes": 278974,
-      "sha256": "1fb82415692b7056a438caf379a4edfb34653359f939e2bfe913ae9e1712153c"
-    },
-    {
-      "path": "assets/index-C5dDI1g9.js",
-      "bytes": 308899,
-      "sha256": "68952d1e0f220ec36557031f909b05f514d07ba08c1b9806029982900f7f5a06"
-    },
-    {
-      "path": "assets/labEngine-BESM87HH.js",
-      "bytes": 9869,
-      "sha256": "e747963bd741ef4298698947bf7cdce02c082179a052bc4c95fc4dab1dcd23cc"
-    },
-    {
       "path": "assets/monogatelogo.png",
       "bytes": 547349,
       "sha256": "8c1edb71aba083213b68477d4b74c2d821264cd29929d6f4a0e6e3f1c7894653"
@@ -185,6 +165,16 @@
       "sha256": "702292d17edc77204aadf130b0cc6560995027a653f47f188372efa4ee92aee9"
     },
     {
+      "path": "assets/OptimizationBoundaryLab-CVhh3pzB.js",
+      "bytes": 13258,
+      "sha256": "5fcdd5c372a72349e9916642fbfbb64178bad07928c677e9e83a7324707ebbfb"
+    },
+    {
+      "path": "assets/PhysicalBuildPanel-BFRFKxjN.js",
+      "bytes": 15802,
+      "sha256": "16b76bdffed6b3f3dc559cd0f386c4e396c19ca87a94f7cbf5cb4b049a35e1a5"
+    },
+    {
       "path": "assets/react-BGrcABR8.js",
       "bytes": 142956,
       "sha256": "65d2e1399c43d7850ee04cc7b910ac5e3f6ce988c00621622ae9e75bc56b8ca8"
@@ -193,6 +183,16 @@
       "path": "assets/react-three-Cw8XSiZv.js",
       "bytes": 41427,
       "sha256": "b159efc83040336dba8d3e45cac8b6df3924f7f8cb44c2ea151fda60854b910b"
+    },
+    {
+      "path": "assets/ReflexContractLab-Di7ySCoU.js",
+      "bytes": 20122,
+      "sha256": "171582256dfe19a5f6f5a7c8e785f6e6ac313b1c60a9e4636f4b970e6da7ffe3"
+    },
+    {
+      "path": "assets/SimulatorBench-m1STbCAS.js",
+      "bytes": 234081,
+      "sha256": "89dc99db7c406b87d8f5fc68bf10ebe424c05a9d8e2ffe36d52de227da4f29f1"
     },
     {
       "path": "assets/three-CcCjNTrj.js",
@@ -216,13 +216,13 @@
     },
     {
       "path": "evidence/evidence_bridge_2026_05_27.json",
-      "bytes": 2286,
-      "sha256": "cb26cd7676067328998af8ec2a8d807433a8dc4d76800ec2ffc59f83234535fd"
+      "bytes": 2353,
+      "sha256": "7ec254c8711f206ddccecd28487152a3e3d4f8cfb4b0ec62c361bbb068ec4d5e"
     },
     {
       "path": "index.html",
-      "bytes": 901,
-      "sha256": "87b6104c84aa8eafac0c1876a9372af7135ed91ada3972ebf27bfe129461d9d5"
+      "bytes": 913,
+      "sha256": "158696a56c0af3083cb70bcc6b266ccde209470027d94f84153693c7a590af77"
     },
     {
       "path": "lessons/addressable-led.pdf",

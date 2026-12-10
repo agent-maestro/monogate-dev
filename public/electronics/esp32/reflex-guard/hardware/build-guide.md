@@ -18,8 +18,11 @@ This file is the short release-structure guide.
    - resistor to LED anode;
    - LED cathode to GND.
 6. Plug in USB and program the ESP32.
-7. Start the local dashboard with
-   `courses\001-guarded-reflex-loops\lab-bundle\start-reflex-dashboard.bat`.
+7. Open the dashboard in Chrome or Edge,
+   `https://monogate.dev/electronics/esp32/reflex-guard/dashboard/live-board.html`,
+   and click `Connect ESP32`. On Windows,
+   `courses\001-guarded-reflex-loops\lab-bundle\start-reflex-dashboard.bat`
+   still starts the local dashboard instead.
 8. Verify pot, safe output, LED, and guard behavior.
 
 ## 01B: Button And Buzzer

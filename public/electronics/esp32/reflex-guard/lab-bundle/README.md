@@ -2,18 +2,51 @@
 
 This folder is the learner-facing hardware dashboard launcher for Reflex Lab 01.
 
-The web course and simulator run in the browser. The physical ESP32 dashboard
-needs a local helper because it reads the board's serial port.
+The web course and simulator run in the browser, and so does the live ESP32
+dashboard now: Chrome or Edge reads the board over USB. The Windows app and the
+Python dashboard in this folder are still here if you prefer them.
 
 ## Quick Start
 
-Use Chrome or Edge for the dashboard path.
+Use Chrome or Edge, on Windows or Mac. Safari and Firefox cannot read a USB
+serial port.
 
-### Windows
+1. Upload the course sketch from Arduino IDE, then close its Serial Monitor:
+   only one program can use the port at a time.
+
+2. Plug in the ESP32 with a data-capable USB cable.
+
+3. Open the dashboard:
+
+```text
+https://monogate.dev/electronics/esp32/reflex-guard/dashboard/live-board.html
+```
+
+4. Click `Connect ESP32` and pick the port that names CP210x, CH340 or USB
+   Serial (Windows shows a COM number; a Mac shows usbserial, SLAB_USBtoUART or
+   wchusbserial).
+
+The status turns green and frames count up, about 18 a second. Nothing is
+installed; frames stay in your browser, and a capture is saved to your
+Downloads folder. Next visit, the browser remembers the board and connects by
+itself.
+
+Uploading a new sketch? Click `Disconnect ESP32` first, upload, then connect
+again.
+
+Mac instructions follow the standard Chrome or Edge workflow and are pending a
+Monogate bench-verified Mac run.
+
+## Other Ways To Run The Dashboard
+
+### Windows App
 
 1. Plug in the ESP32 with a data-capable USB cable.
+
 2. Double-click `MonogateDashboard.exe` if it is present.
+
 3. If you do not see the exe, double-click `start-reflex-dashboard.bat`.
+
 4. Wait for the browser to open:
 
 ```text
@@ -23,7 +56,7 @@ http://127.0.0.1:5191/live-board
 The dashboard scans for the ESP32 automatically. If Windows is still assigning
 the USB port, wait about 5 seconds and click `Scan Again`.
 
-### Mac
+### Mac, From Terminal
 
 The one-click launcher is Windows-only in this release. On Mac, run the same
 dashboard directly from Terminal:
@@ -43,12 +76,9 @@ Then open Chrome or Edge:
 http://127.0.0.1:5191/live-board
 ```
 
-Mac instructions follow the standard ESP32/macOS workflow and are pending a
-Monogate bench-verified Mac run.
-
 ## Optional Port Override
 
-From PowerShell:
+For the Windows launcher, from PowerShell:
 
 ```powershell
 $env:MG_SERIAL_PORT = "COM7"
@@ -61,7 +91,7 @@ Optional baud override:
 $env:MG_SERIAL_BAUD = "115200"
 ```
 
-## What This Starts
+## What The Launcher Starts
 
 The launcher starts:
 
@@ -92,5 +122,7 @@ Those outputs become part of the course evidence packet.
 
 ## Boundary
 
-This is a local lab helper, not cloud software. It does not upload serial data
-or certify hardware behavior.
+The web dashboard is a page on monogate.dev, but the board is read inside your
+browser: serial data is not uploaded. The Windows app and the Python dashboard
+are local lab helpers, not cloud software, and do not upload serial data
+either. None of them certifies hardware behavior.
