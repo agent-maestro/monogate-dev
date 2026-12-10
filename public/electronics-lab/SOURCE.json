@@ -1,11 +1,11 @@
 {
   "schema_version": "monogate.electronics_lab_source.v0",
-  "generated_at": "2026-12-10T07:25:54.607577+00:00",
+  "generated_at": "2026-12-10T08:30:17.802319+00:00",
   "public_route": "https://monogate.dev/electronics",
   "public_rewrite_target": "/electronics-lab/index.html",
   "source_repo": "https://github.com/agent-maestro/monogate-electronics",
   "source_path": "apps/electronics-lab",
-  "source_commit": "7fec6b77830c4aaffe8c9f201c6b6feabf9295bd",
+  "source_commit": "2f1c0161d408a74234b9dcd64bd877197a5dbd18",
   "source_dirty": false,
   "source_status": [],
   "build_command": "python scripts/sync_electronics_lab_public.py",
@@ -65,19 +65,19 @@
   },
   "artifacts": [
     {
-      "path": "assets/AnalogContractLab-h90SXR6i.js",
+      "path": "assets/AnalogContractLab-DTgUXxI2.js",
       "bytes": 11995,
-      "sha256": "b8fd64a6373d1113345b3a721f3413dd2de2778693dbbfdbe0ee01dbc58d86b5"
+      "sha256": "b09af2f52c9e4c9e6a5a2a60742b27cfd590d9134bf05f79ce7d18a81878dea4"
     },
     {
-      "path": "assets/Arty002ContractLab-Cpx5crWp.js",
+      "path": "assets/Arty002ContractLab-CHvbL9Bs.js",
       "bytes": 9511,
-      "sha256": "a15b85b368fb38088740417e8848ecd6099d4c793c27adb75f4bce788aedac92"
+      "sha256": "d8eba703ca4f4b4757c16c870be4756862c28ee0bdce73ac90e35beb51bdb27b"
     },
     {
-      "path": "assets/ArtyA7Simulator-Bq0IbDcl.js",
+      "path": "assets/ArtyA7Simulator-BB0i9Svp.js",
       "bytes": 76853,
-      "sha256": "8b1caff38fbcd391d59d8035cfea52eaf5d879d22312287f726308f8223cccc4"
+      "sha256": "60f88e3d68fbe26af8f2d4949ac2a00262bd273b992af514689f2cae0f00ad36"
     },
     {
       "path": "assets/artyContractLab-BFsAMKSl.js",
@@ -85,9 +85,9 @@
       "sha256": "ea6938f28ea1872213ffd36db7bbe46ffd6921a7239534ba3fa8c297576fbde5"
     },
     {
-      "path": "assets/ArtyContractLab-CVLxBti0.js",
+      "path": "assets/ArtyContractLab-DtwpXQ6s.js",
       "bytes": 8142,
-      "sha256": "cf7879893ab0613c2726bfea210413dc730092a869a0680fd40ae38ab64531b2"
+      "sha256": "56275d365b311a5bf98a661d62dce65a98e4ebdbbc199929de6f972163a69472"
     },
     {
       "path": "assets/artyGuardModel-oyLThbPX.js",
@@ -95,9 +95,9 @@
       "sha256": "50a6bb706981b10abdd296caf67db47db7d886ea407c53dce1f19c86d4601d6e"
     },
     {
-      "path": "assets/ArtyPhysicalBuild-DSzBEMDH.js",
+      "path": "assets/ArtyPhysicalBuild-DLNQFlXd.js",
       "bytes": 9796,
-      "sha256": "c4ae1593414c1b5888d0dfa05f0e473e04b09a18d2db15cc455e2e682f3e365d"
+      "sha256": "e6d8d2c8f4e39b58b0096ffe219bdddc074645a312557888b319e57b967cf5e7"
     },
     {
       "path": "assets/ArtyServoGuardSim-DBM3W9eP.js",
@@ -105,29 +105,29 @@
       "sha256": "a19e87cb2b2205d1778078417f5dde998013d8a121d3e7355bbd2c7cb40a7385"
     },
     {
-      "path": "assets/EmlProvenancePanel-DY-pVjJj.js",
+      "path": "assets/EmlProvenancePanel-IK4zcWAU.js",
       "bytes": 5533,
-      "sha256": "834d9184e64c0ba32e77e070702e347e3b19d0ce47fd046cdacff705f2b0f439"
+      "sha256": "e69b0121c483dcfc89bb5cc931d1550054adebe1b4ce6f4c58cfa0bcf8544b60"
     },
     {
-      "path": "assets/GlossaryHint-BWyyb8i5.js",
+      "path": "assets/GlossaryHint-DAPz6plN.js",
       "bytes": 671,
-      "sha256": "fcfdef7c035858a22114b3e0b92d6d89b57c9d0754e0303dfa109f7ff5096c4f"
+      "sha256": "cbe292873df86dbc12c17e387f6a37e1e31d7940ec3f37b644c6885c50587192"
     },
     {
-      "path": "assets/icons-D5y1r_AZ.js",
-      "bytes": 38059,
-      "sha256": "f41cd329fa23e409a8ba7c5eff20dc16b33f8817b9b10573b2866b86931665ca"
+      "path": "assets/icons-D9_qeR16.js",
+      "bytes": 38446,
+      "sha256": "f7dc3ec23601df4105e7a773f76188238a21657c88e6954bf078b328d4002ef9"
     },
     {
-      "path": "assets/index-CbOfYQ7J.js",
-      "bytes": 311298,
-      "sha256": "c4c3586dcf8dab635651ebd10b79a17692613cebddce11da9fa7eaa323254ae0"
+      "path": "assets/index-Cv2-msnS.css",
+      "bytes": 281088,
+      "sha256": "762492c1e67d89733b04bbc4b8836be5104eeb5a085c6528a72cb15be4a4b9e5"
     },
     {
-      "path": "assets/index-CIE03IqY.css",
-      "bytes": 278755,
-      "sha256": "14914ac124fa674624548fdf3d4136092b104f0da9c84788b5be1f49f6993109"
+      "path": "assets/index-vN3B23Me.js",
+      "bytes": 311330,
+      "sha256": "417e2be04b6d0b59ea41358a95a2bd659c46c1041ee394984316d8f83da32ea9"
     },
     {
       "path": "assets/labEngine-BESM87HH.js",
@@ -135,24 +135,24 @@
       "sha256": "e747963bd741ef4298698947bf7cdce02c082179a052bc4c95fc4dab1dcd23cc"
     },
     {
-      "path": "assets/MonogateArtyEduLiveTool-BDQrIvS-.js",
+      "path": "assets/MonogateArtyEduLiveTool-B9xAJYTA.js",
       "bytes": 5249,
-      "sha256": "635df1337868c2aaf7404df4e37bfd175ef7715ec70b4964e69897d690d68dfd"
+      "sha256": "da392f59417bd340796cb3c4d4cde9682f61b2a2bce952daeb761c8f12b4eba8"
     },
     {
-      "path": "assets/MonogateEduLiveTool-CxlNpVj8.js",
+      "path": "assets/MonogateEduLiveTool-BYPeoMj2.js",
       "bytes": 5238,
-      "sha256": "a6d39a074326d79ac1eb34426d960e0f678b9462b726a4f0de67f879e34db2e4"
+      "sha256": "54bd82c27b383c744fe2bff8b2106e29833439c74484312c36e9c2800222d8a4"
     },
     {
-      "path": "assets/MonogateEduTool-Cip27qLE.js",
+      "path": "assets/MonogateEduTool-CxqpuHm6.js",
       "bytes": 25604,
-      "sha256": "533ae1c937be05364d53e15641410a0f31da30dbeefcd3207e21fc003b6f7947"
+      "sha256": "db8519ebbed7badd88f88139920cd6edf44aea471e3ef047523ee1ce4610bb7e"
     },
     {
-      "path": "assets/MonogateEduVideoTool-BfkU5a_B.js",
+      "path": "assets/MonogateEduVideoTool-BI9vk_oB.js",
       "bytes": 6114,
-      "sha256": "abfea8f6ede1cfc5787ca760cea143783a026a90663adfe592d502ef26509e45"
+      "sha256": "d5bf837f87234adcb7181d5255eddf996f991f23497c9ce2a701802cd5281eff"
     },
     {
       "path": "assets/monogatelogo.png",
@@ -165,14 +165,14 @@
       "sha256": "702292d17edc77204aadf130b0cc6560995027a653f47f188372efa4ee92aee9"
     },
     {
-      "path": "assets/OptimizationBoundaryLab-CVhh3pzB.js",
+      "path": "assets/OptimizationBoundaryLab-BkHHciS7.js",
       "bytes": 13258,
-      "sha256": "5fcdd5c372a72349e9916642fbfbb64178bad07928c677e9e83a7324707ebbfb"
+      "sha256": "58b5b24641e648dc6b9e9212383756697ac193c44b65de5cef4577e23b534206"
     },
     {
-      "path": "assets/PhysicalBuildPanel-BrBcZQ0E.js",
-      "bytes": 15556,
-      "sha256": "236a936d7b5a6e23008bfac0eca306690038bac73083f01d69f32099fd635b34"
+      "path": "assets/PhysicalBuildPanel-BdMXJLWh.js",
+      "bytes": 20020,
+      "sha256": "a7c94af4f35bed55f579f4df831fd342c89194db3523d395adf581d88512446b"
     },
     {
       "path": "assets/react-BGrcABR8.js",
@@ -185,14 +185,14 @@
       "sha256": "b159efc83040336dba8d3e45cac8b6df3924f7f8cb44c2ea151fda60854b910b"
     },
     {
-      "path": "assets/ReflexContractLab-Di7ySCoU.js",
+      "path": "assets/ReflexContractLab-T_USYR53.js",
       "bytes": 20122,
-      "sha256": "171582256dfe19a5f6f5a7c8e785f6e6ac313b1c60a9e4636f4b970e6da7ffe3"
+      "sha256": "ceb4e9e962b5df2204d98abce8448ad741ab1be094f88a56310af89a4b331f53"
     },
     {
-      "path": "assets/SimulatorBench-DMj8tNpX.js",
+      "path": "assets/SimulatorBench-CDtXUVPg.js",
       "bytes": 234081,
-      "sha256": "74b035020c736731f7d2f44199335bdc37a17c21936be40db98cba64f94da357"
+      "sha256": "120f3dd535d5d497d723f70431b3d5e64341403e8a7c9e1a6a586d30cedb4111"
     },
     {
       "path": "assets/three-CcCjNTrj.js",
@@ -200,9 +200,9 @@
       "sha256": "362d615f866402069456348cac4d7095aa2e1a9a7d837c914f28b80da2cfe5b8"
     },
     {
-      "path": "assets/traceClip-BvFRVYN3.js",
+      "path": "assets/traceClip-ZtMzZb2q.js",
       "bytes": 46386,
-      "sha256": "89066675bf2dae8a1b79986f59bd6720dabd221afe56b94e68c8ccb44a1a32f5"
+      "sha256": "879a7c67c0a2e58d7222e5a92a4d1b43d06326e72e78cb9113b649ff965c9110"
     },
     {
       "path": "assets/vendor-D_gfsaub.js",
@@ -222,7 +222,7 @@
     {
       "path": "index.html",
       "bytes": 913,
-      "sha256": "a31ca3b69ab27bef45827e89d3e0cf9097abda93e70946fdc9487171d03ea84e"
+      "sha256": "80b02c616eeef1f17f42f2c74408c939e95fb18fd30ed133834a932eb93dff35"
     },
     {
       "path": "lessons/addressable-led.pdf",
